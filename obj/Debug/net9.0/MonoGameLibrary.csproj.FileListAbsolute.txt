@@ -1,0 +1,12 @@
+D:\workspace\vs\Project1\MonoGameLibrary\bin\Debug\net9.0\MonoGameLibrary.deps.json
+D:\workspace\vs\Project1\MonoGameLibrary\bin\Debug\net9.0\MonoGameLibrary.dll
+D:\workspace\vs\Project1\MonoGameLibrary\bin\Debug\net9.0\MonoGameLibrary.pdb
+D:\workspace\vs\Project1\MonoGameLibrary\obj\Debug\net9.0\MonoGameLibrary.csproj.AssemblyReference.cache
+D:\workspace\vs\Project1\MonoGameLibrary\obj\Debug\net9.0\MonoGameLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs\Project1\MonoGameLibrary\obj\Debug\net9.0\MonoGameLibrary.AssemblyInfoInputs.cache
+D:\workspace\vs\Project1\MonoGameLibrary\obj\Debug\net9.0\MonoGameLibrary.AssemblyInfo.cs
+D:\workspace\vs\Project1\MonoGameLibrary\obj\Debug\net9.0\MonoGameLibrary.csproj.CoreCompileInputs.cache
+D:\workspace\vs\Project1\MonoGameLibrary\obj\Debug\net9.0\MonoGameLibrary.dll
+D:\workspace\vs\Project1\MonoGameLibrary\obj\Debug\net9.0\refint\MonoGameLibrary.dll
+D:\workspace\vs\Project1\MonoGameLibrary\obj\Debug\net9.0\MonoGameLibrary.pdb
+D:\workspace\vs\Project1\MonoGameLibrary\obj\Debug\net9.0\ref\MonoGameLibrary.dll
